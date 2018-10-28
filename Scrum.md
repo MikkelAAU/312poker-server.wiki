@@ -42,3 +42,11 @@ The group again meets up for a short meeting to discuss what to do with the rais
 
 Sprint 2 - day 4
 The group discuss who should work on the Rules class and HandleASession class, so the individual group member can push the last code from home. 
+
+Sprint 2 - day 6 
+The group pushes the final changes and finalizes the server and tests it with the client side to see if its functioning and it is, therefor the group can now hand in their project together.
+
+The team gathers for a review of the second sprint and agrees that it was better than the first sprint, the group was more focused this time and was better at communication members in-between and that it was overall a better time around.
+
+Sprint Retrospective
+The game is finalized, the group did all they could, now is up to the project owner; Eva, to see if the current version is how she would have like it to be.  
