@@ -1,1 +1,1 @@
-![](https://imagebin.ca/v/4KefjUg1vYFu)
+Use case diagram = https://imagebin.ca/v/4KefjUg1vYFu
