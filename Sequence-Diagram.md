@@ -1,1 +1,1 @@
-https://files.slack.com/files-pri/TCVEZ9Y5R-FDNSG23FE/bobbyserver.png
+Server sequence diagram = https://imagebin.ca/v/4Keb0wgKjEs3
