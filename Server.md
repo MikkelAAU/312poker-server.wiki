@@ -49,3 +49,6 @@ The test proves successful to some degree, the players can play the game all the
 
 Sprint 2 - day 3
 The group again meets up for a short meeting to discuss what to do with the raise command and how to fix it and that after that the rules and combinations of cards should be implemented.
+
+Sprint 2 - day 4
+The group discuss who should work on the Rules class and HandleASession class, so the individual group member can push the last code from home. 
