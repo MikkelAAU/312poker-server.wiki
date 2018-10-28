@@ -41,7 +41,7 @@ Sprint 2 - day 1
 The group meets up for the first daily scrum meeting of the 2. sprint and discusses the plans for the day. Today they would implement a class that could handle a poker session and setup a poker session with all the players currently connected, and deal cards to them and deal cards to the table during the game. The team works all day on this setup.
 
 Sprint 2 - day 2
-The group meets up for a short meeting and discuss how to continue from yesterday's progress and talks about what to do to finish with the handle session today.
+The group meets up for a short meeting and discuss how to continue from yesterday's progress and talks about what to do to finish with the handle session today. A recent problem has occurred and a group member had to fix it by re-upload most of the project to the git therefore has a significant higher contribution with adding and deletion of codes compared to the other. 
 
 The groups splits again and works again and manages by the end of the day  to complete the handle session class with commands for playing the game (call, check, raise, fold).
 At the end of the day the group meets up with the client team and tests the progress to see if the handle session can designate turns and that all players can play through all rounds.
